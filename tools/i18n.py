@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""blackjackdrill-lp の共通部分（head の canonical・css・上のバー・フッター・更新日）を書き戻す。
-digitspan-lp の tools/i18n.py をもとに、英語1言語・JS なしにしたもの。
+"""blackjackdrill-lp の共通部分（head の canonical / hreflang・css・上のバー・言語の切り替え・フッター・更新日）を書き戻す。
+digitspan-lp の tools/i18n.py をもとに、JS なしにしたもの。英語が基準（正本）で、ほかの言語は翻訳。
 
 各 HTML は次の3つの目印を持つ。目印のあいだはこのスクリプトが上書きするので、
 手で書かない。目印の外（title / description / og / 本文）だけを手で書く。
@@ -36,8 +36,9 @@ NAV = ["support", "privacy", "terms"]
 CONTACT = "fukuidinotech@gmail.com"
 CSS = "style.css"
 
-# **v1.0 は英語のみ。en は repo 直下。** 言語を足すときは同名のサブディレクトリを作ってここに足す
-# （アプリの SiteLinks・fastlane/metadata/<locale>/ の URL も同時に直す。足す前に /reviewing-legal）
+# **en は repo 直下、ほかは同名のサブディレクトリ。** 言語を足す／減らすときは、アプリの SiteLinks・Makefile の LANGS・
+# fastlane/metadata/<locale>/ の URL も同時に直す（足す前に /reviewing-legal）。
+# 韓国語は入れない（韓国のストアは模擬ギャンブル「頻繁」のアプリに等級分類番号を求めるので配信されない）
 LANGS = {
     "en": {
         "dir": "", "locale": "en_US", "native": "English",
@@ -46,11 +47,39 @@ LANGS = {
         "contact": "Contact",
         "updated": "Last updated", "date": "{month} {d}, {y}",
     },
+    # --- 翻訳（ここから下は英語の翻訳）---
+    "ja": {"dir": "ja", "locale": "ja_JP", "native": "日本語", "pick": "言語を選ぶ", "home": "トップ", "privacy": "プライバシーポリシー", "terms": "利用規約", "contact": "お問い合わせ", "updated": "最終更新日", "date": "{y}年{m}月{d}日", "app": "Blackjack Drill", "tagline": "iOS 向けのベーシックストラテジー練習", "support": "サポート"},
+    "de": {"dir": "de", "locale": "de_DE", "native": "Deutsch", "pick": "Sprache wählen", "home": "Startseite", "privacy": "Datenschutzerklärung", "terms": "Nutzungsbedingungen", "contact": "Kontakt", "updated": "Zuletzt aktualisiert", "date": "{d}. {month} {y}", "app": "Blackjack Drill", "tagline": "Basisstrategie-Training für iOS", "support": "Support"},
+    "fr": {"dir": "fr", "locale": "fr_FR", "sep": " : ", "native": "Français", "pick": "Choisir la langue", "home": "Accueil", "privacy": "Politique de confidentialité", "terms": "Conditions d’utilisation", "contact": "Nous contacter", "updated": "Dernière mise à jour", "date": "{d} {month} {y}", "app": "Blackjack Drill", "tagline": "entraînement à la stratégie de base pour iOS", "support": "Assistance"},
+    "es": {"dir": "es", "locale": "es_ES", "native": "Español", "pick": "Elegir idioma", "home": "Inicio", "privacy": "Política de privacidad", "terms": "Términos de uso", "contact": "Contacto", "updated": "Última actualización", "date": "{d} de {month} de {y}", "app": "Blackjack Drill", "tagline": "práctica de estrategia básica para iOS", "support": "Soporte"},
+    "it": {"dir": "it", "locale": "it_IT", "native": "Italiano", "pick": "Scegli la lingua", "home": "Home", "privacy": "Informativa sulla privacy", "terms": "Termini di utilizzo", "contact": "Contattaci", "updated": "Ultimo aggiornamento", "date": "{d} {month} {y}", "app": "Blackjack Drill", "tagline": "allenamento sulla strategia di base per iOS", "support": "Supporto"},
+    "pt-BR": {"dir": "pt-BR", "locale": "pt_BR", "native": "Português (Brasil)", "pick": "Escolha o idioma", "home": "Início", "privacy": "Política de Privacidade", "terms": "Termos de Uso", "contact": "Contato", "updated": "Última atualização", "date": "{d} de {month} de {y}", "app": "Blackjack Drill", "tagline": "treino de estratégia básica para iOS", "support": "Suporte"},
+    "nl": {"dir": "nl", "locale": "nl_NL", "native": "Nederlands", "pick": "Kies een taal", "home": "Home", "privacy": "Privacybeleid", "terms": "Gebruiksvoorwaarden", "contact": "Contact", "updated": "Laatst bijgewerkt", "date": "{d} {month} {y}", "app": "Blackjack Drill", "tagline": "basisstrategie oefenen voor iOS", "support": "Ondersteuning"},
+    "pl": {"dir": "pl", "locale": "pl_PL", "native": "Polski", "pick": "Wybierz język", "home": "Strona główna", "privacy": "Polityka prywatności", "terms": "Regulamin", "contact": "Kontakt", "updated": "Ostatnia aktualizacja", "date": "{d} {month} {y}", "app": "Blackjack Drill", "tagline": "trening strategii podstawowej na iOS", "support": "Wsparcie"},
+    "ru": {"dir": "ru", "locale": "ru_RU", "native": "Русский", "pick": "Выберите язык", "home": "Главная", "privacy": "Политика конфиденциальности", "terms": "Условия использования", "contact": "Связаться с нами", "updated": "Последнее обновление", "date": "{d} {month} {y} г.", "app": "Blackjack Drill", "tagline": "тренировка базовой стратегии для iOS", "support": "Поддержка"},
+    "ar": {"dir": "ar", "locale": "ar_AR", "rtl": True, "native": "العربية", "pick": "اختيار اللغة", "home": "الرئيسية", "privacy": "سياسة الخصوصية", "terms": "شروط الخدمة", "contact": "التواصل معنا", "updated": "آخر تحديث", "date": "{d} {month} {y}", "app": "Blackjack Drill", "tagline": "تدريب على الاستراتيجية الأساسية لنظام iOS", "support": "الدعم"},
+    "he": {"dir": "he", "locale": "he_IL", "rtl": True, "native": "עברית", "pick": "בחירת שפה", "home": "דף הבית", "privacy": "מדיניות פרטיות", "terms": "תנאי שימוש", "contact": "יצירת קשר", "updated": "עודכן לאחרונה", "date": "{d} ב{month} {y}", "app": "Blackjack Drill", "tagline": "תרגול אסטרטגיה בסיסית ל-iOS", "support": "תמיכה"},
+    "vi": {"dir": "vi", "locale": "vi_VN", "native": "Tiếng Việt", "pick": "Chọn ngôn ngữ", "home": "Trang chủ", "privacy": "Chính sách quyền riêng tư", "terms": "Điều khoản sử dụng", "contact": "Liên hệ", "updated": "Cập nhật lần cuối", "date": "{d} tháng {m} năm {y}", "app": "Blackjack Drill", "tagline": "luyện chiến lược cơ bản trên iOS", "support": "Hỗ trợ"},
+    "zh-Hans": {"dir": "zh-Hans", "locale": "zh_CN", "native": "简体中文", "pick": "选择语言", "home": "首页", "privacy": "隐私政策", "terms": "使用条款", "contact": "联系我们", "updated": "最后更新", "date": "{y}年{m}月{d}日", "app": "Blackjack Drill", "tagline": "iOS 版基本策略练习", "support": "支持"},
+    "zh-Hant": {"dir": "zh-Hant", "locale": "zh_TW", "native": "繁體中文", "pick": "選擇語言", "home": "首頁", "privacy": "隱私權政策", "terms": "使用條款", "contact": "聯絡我們", "updated": "最後更新日期", "date": "{y}年{m}月{d}日", "app": "Blackjack Drill", "tagline": "iOS 上的基本策略練習", "support": "支援"},
+    # --- /翻訳 ---
 }
 
 MONTHS = {
     "en": ["", "January", "February", "March", "April", "May", "June",
            "July", "August", "September", "October", "November", "December"],
+    # --- 月の名前（翻訳）---
+    "de": ["", "Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"],
+    "fr": ["", "janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"],
+    "es": ["", "enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"],
+    "it": ["", "gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"],
+    "pt-BR": ["", "janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"],
+    "nl": ["", "januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"],
+    "pl": ["", "stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca", "lipca", "sierpnia", "września", "października", "listopada", "grudnia"],
+    "ru": ["", "января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"],
+    "ar": ["", "يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"],
+    "he": ["", "ינואר", "פברואר", "מרץ", "אפריל", "מאי", "יוני", "יולי", "אוגוסט", "ספטמבר", "אוקטובר", "נובמבר", "דצמבר"],
+    # --- /月の名前 ---
 }
 
 
@@ -172,7 +201,9 @@ def apply(text: str, lang: str, page: str) -> str:
         text = pattern.sub(lambda m: f"{m.group(1)}\n{fn(lang, page)}\n{m.group(2)}", text)
     text = re.sub(r'(<p class="updated" data-updated="(\d{4}-\d{2}-\d{2})">).*?(</p>)',
                   lambda m: f"{m.group(1)}{date_text(lang, m.group(2))}{m.group(3)}", text, flags=re.S)
-    text = re.sub(r'<html lang="[^"]*"(?: dir="[^"]*")?>', f'<html lang="{lang}">', text, count=1)
+    # 右から左の言語（ar・he）は dir を付ける。ほかは付けない（付いていたら外す）
+    direction = ' dir="rtl"' if LANGS[lang].get("rtl") else ""
+    text = re.sub(r'<html lang="[^"]*"(?: dir="[^"]*")?>', f'<html lang="{lang}"{direction}>', text, count=1)
     return text
 
 

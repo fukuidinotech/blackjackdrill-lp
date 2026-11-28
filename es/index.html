@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blackjack Drill — Practica la estrategia básica con preguntas de 4 opciones</title>
+<meta name="description" content="Una app de práctica para iOS con la que aprender la estrategia básica del blackjack. Ves una mano, eliges entre Pedir, Plantarse, Doblar o Dividir y lees una línea de explicación tras cada respuesta. Solo para practicar: sin juegos de azar con dinero real, sin apuestas y sin fichas. Para adultos (18+).">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Blackjack Drill — Practica la estrategia básica">
+<meta property="og:description" content="Aprende la estrategia básica del blackjack con preguntas de 4 opciones. Solo para practicar: sin juegos de azar con dinero real.">
+<!--chrome:alt-->
+<link rel="canonical" href="https://fukuidinotech.github.io/blackjackdrill-lp/es/">
+<link rel="alternate" hreflang="en" href="https://fukuidinotech.github.io/blackjackdrill-lp/">
+<link rel="alternate" hreflang="ja" href="https://fukuidinotech.github.io/blackjackdrill-lp/ja/">
+<link rel="alternate" hreflang="de" href="https://fukuidinotech.github.io/blackjackdrill-lp/de/">
+<link rel="alternate" hreflang="fr" href="https://fukuidinotech.github.io/blackjackdrill-lp/fr/">
+<link rel="alternate" hreflang="es" href="https://fukuidinotech.github.io/blackjackdrill-lp/es/">
+<link rel="alternate" hreflang="it" href="https://fukuidinotech.github.io/blackjackdrill-lp/it/">
+<link rel="alternate" hreflang="pt-BR" href="https://fukuidinotech.github.io/blackjackdrill-lp/pt-BR/">
+<link rel="alternate" hreflang="nl" href="https://fukuidinotech.github.io/blackjackdrill-lp/nl/">
+<link rel="alternate" hreflang="pl" href="https://fukuidinotech.github.io/blackjackdrill-lp/pl/">
+<link rel="alternate" hreflang="ru" href="https://fukuidinotech.github.io/blackjackdrill-lp/ru/">
+<link rel="alternate" hreflang="ar" href="https://fukuidinotech.github.io/blackjackdrill-lp/ar/">
+<link rel="alternate" hreflang="he" href="https://fukuidinotech.github.io/blackjackdrill-lp/he/">
+<link rel="alternate" hreflang="vi" href="https://fukuidinotech.github.io/blackjackdrill-lp/vi/">
+<link rel="alternate" hreflang="zh-Hans" href="https://fukuidinotech.github.io/blackjackdrill-lp/zh-Hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://fukuidinotech.github.io/blackjackdrill-lp/zh-Hant/">
+<link rel="alternate" hreflang="x-default" href="https://fukuidinotech.github.io/blackjackdrill-lp/">
+<link rel="stylesheet" href="../style.css?v=b884d213">
+<link rel="icon" href="data:,">
+<meta property="og:url" content="https://fukuidinotech.github.io/blackjackdrill-lp/es/">
+<meta property="og:site_name" content="Blackjack Drill">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="he_IL">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta name="twitter:card" content="summary">
+<!--/chrome:alt-->
+</head>
+<body>
+<!--chrome:nav-->
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">21</span>Blackjack Drill</a>
+  <nav class="langs">
+    <details class="langpick">
+      <summary>Español</summary>
+      <ul>
+        <li><a lang="en" hreflang="en" href="../index.html">English</a></li>
+        <li><a lang="ja" hreflang="ja" href="../ja/index.html">日本語</a></li>
+        <li><a lang="de" hreflang="de" href="../de/index.html">Deutsch</a></li>
+        <li><a lang="fr" hreflang="fr" href="../fr/index.html">Français</a></li>
+        <li><a lang="es" hreflang="es" href="index.html" aria-current="true">Español</a></li>
+        <li><a lang="it" hreflang="it" href="../it/index.html">Italiano</a></li>
+        <li><a lang="pt-BR" hreflang="pt-BR" href="../pt-BR/index.html">Português (Brasil)</a></li>
+        <li><a lang="nl" hreflang="nl" href="../nl/index.html">Nederlands</a></li>
+        <li><a lang="pl" hreflang="pl" href="../pl/index.html">Polski</a></li>
+        <li><a lang="ru" hreflang="ru" href="../ru/index.html">Русский</a></li>
+        <li><a lang="ar" hreflang="ar" href="../ar/index.html">العربية</a></li>
+        <li><a lang="he" hreflang="he" href="../he/index.html">עברית</a></li>
+        <li><a lang="vi" hreflang="vi" href="../vi/index.html">Tiếng Việt</a></li>
+        <li><a lang="zh-Hans" hreflang="zh-Hans" href="../zh-Hans/index.html">简体中文</a></li>
+        <li><a lang="zh-Hant" hreflang="zh-Hant" href="../zh-Hant/index.html">繁體中文</a></li>
+      </ul>
+    </details>
+  </nav>
+  <nav class="pages">
+    <a href="index.html" aria-current="page">Inicio</a>
+    <a href="support/index.html">Soporte</a>
+    <a href="privacy/index.html">Política de privacidad</a>
+    <a href="terms/index.html">Términos de uso</a>
+  </nav>
+</header>
+<!--/chrome:nav-->
+<main>
+  <section class="hero">
+    <div>
+      <p class="eyebrow">Práctica de estrategia básica · iOS</p>
+      <h1>Aprende la jugada correcta, una mano a la vez.</h1>
+      <p class="lead">Blackjack Drill es un cuaderno de práctica de la estrategia básica del blackjack. Ves la carta visible del crupier y tus dos cartas, y eliges entre Pedir, Plantarse, Doblar o Dividir. Tras cada respuesta recibes una línea de explicación, para que la jugada tenga sentido la próxima vez que la veas.</p>
+      <p class="soon">Próximamente en el App Store</p>
+      <p class="soon-sub">Para iPhone con iOS 17 o posterior. El nombre de la app es provisional y puede cambiar antes del lanzamiento.</p>
+    </div>
+
+    <figure class="demo" aria-label="Pregunta de ejemplo: el crupier muestra un 6, tienes 13 duro y la respuesta es Plantarse.">
+      <p class="demo-label">Carta visible del crupier</p>
+      <div class="demo-cards" aria-hidden="true">
+        <div class="card"><span class="rank">6</span><span class="suit">♣</span></div>
+      </div>
+      <p class="demo-label">Tu mano · <b>13 duro</b></p>
+      <div class="demo-cards" aria-hidden="true">
+        <div class="card"><span class="rank">8</span><span class="suit">♠</span></div>
+        <div class="card"><span class="rank">5</span><span class="suit red">♥</span></div>
+      </div>
+      <p class="demo-feedback"><strong>CORRECTO</strong><span>Plántate con 13 contra un 6. Es probable que el crupier se pase.</span></p>
+      <ul class="demo-choices" aria-hidden="true">
+        <li>PEDIR</li>
+        <li class="is-right">PLANTARSE</li>
+        <li>DOBLAR</li>
+        <li class="unavailable">DIVIDIR</li>
+      </ul>
+      <figcaption>Ilustración de una pregunta, no una captura de pantalla. La app publicada puede verse distinta.</figcaption>
+    </figure>
+  </section>
+
+  <div class="notice">
+    <p><strong>Solo para practicar.</strong> Blackjack Drill no tiene juegos de azar con dinero real, ni apuestas, ni fichas, y en ella no puedes ganar ni perder nada. No garantiza ningún resultado en una mesa real. Para adultos (18+).</p>
+  </div>
+
+  <h2>Cómo funciona</h2>
+  <ol class="steps">
+    <li><strong>Abre la app y empieza</strong><span>Con un toque empieza una sesión de 10 preguntas. Sin registro y sin preguntas de configuración.</span></li>
+    <li><strong>Elige una de cuatro jugadas</strong><span>Pedir, Plantarse, Doblar o Dividir, para la mano que tienes delante.</span></li>
+    <li><strong>Lee el motivo</strong><span>Aciertes o falles, ves la jugada de la estrategia básica y una línea que explica por qué.</span></li>
+    <li><strong>Repite lo que fallaste</strong><span>Después de una sesión, practica solo las manos en las que te equivocaste.</span></li>
+  </ol>
+
+  <h2>Qué puedes hacer</h2>
+  <ul class="features">
+    <li>Practicar la estrategia básica con preguntas de 4 opciones: manos duras, manos blandas y pares</li>
+    <li>Una línea de explicación tras cada respuesta</li>
+    <li>Un resultado al final de cada sesión: porcentaje de aciertos, tiempo medio de respuesta, racha más larga y las manos que más fallaste</li>
+    <li>Un repaso formado solo por las manos que fallaste, para que cometas menos errores en ellas la próxima vez</li>
+    <li>Sin cuenta. Tus registros de práctica se quedan en tu dispositivo</li>
+    <li>Sin anuncios mientras respondes preguntas</li>
+  </ul>
+  <p class="note">Las preguntas dan por supuestas unas reglas de mesa habituales: de 4 a 8 barajas, el crupier se planta con 17 blando, se permite doblar tras dividir y no hay rendición. Las mesas varían, así que comprueba las reglas del lugar donde juegues.</p>
+
+  <h2>Gratis y Pro</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th></th><th>Gratis (con anuncios)</th><th>Pro (suscripción)</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Práctica de estrategia básica</th><td>Ilimitada</td><td>Ilimitada</td></tr>
+        <tr><th scope="row">Repetir las manos que fallaste</th><td>Una vez al día</td><td>Ilimitado</td></tr>
+        <tr><th scope="row">Reglas de la mesa</th><td>Reglas estándar</td><td>Cambia dos reglas: si el crupier pide o se planta con 17 blando, y doblar tras dividir</td></tr>
+        <tr><th scope="row">Anuncios</th><td>Se muestran</td><td>Ninguno</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">La app se puede usar gratis con anuncios (Google AdMob). Los anuncios aparecen en las pantallas de inicio y de resultados y entre sesiones, nunca durante la práctica.</p>
+  <p class="note">Pro es una suscripción de renovación automática, mensual o anual. El precio se muestra en la app y en el App Store antes de comprar. Se renueva automáticamente salvo que la canceles al menos 24 horas antes de que termine el periodo en curso, y puedes cancelarla en cualquier momento en los ajustes de tu cuenta del App Store. Consulta los <a href="terms/index.html">Términos de uso</a> y la <a href="privacy/index.html">Política de privacidad</a>.</p>
+
+  <h2>Por favor, lee esto</h2>
+  <p class="note">Blackjack Drill es una herramienta de estudio para adultos (18+). No ofrece juegos de azar con dinero real, y no hay dinero ni premios de ningún tipo. Sirve para practicar lejos de la mesa y no está pensada para usarse mientras se juega en una mesa real. La estrategia básica te ayuda a cometer menos errores; no elimina la ventaja de la casa, y nada en la app promete ningún resultado en una partida real. Las leyes sobre los juegos de azar y los límites de edad varían según el lugar; respeta las normas del lugar donde estés. Si el juego deja de ser divertido, busca apoyo en un servicio de ayuda de tu zona.</p>
+</main>
+<!--chrome:foot-->
+<footer>
+  <p class="foot-links">
+    <a href="support/index.html">Soporte</a>
+    <a href="privacy/index.html">Política de privacidad</a>
+    <a href="terms/index.html">Términos de uso</a>
+    <a href="mailto:fukuidinotech@gmail.com">Contacto</a>
+  </p>
+  <p>Blackjack Drill — práctica de estrategia básica para iOS</p>
+  <p>&copy; 2026 Toru Fukui</p>
+</footer>
+<!--/chrome:foot-->
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>תרגול אסטרטגיה בסיסית בשאלות של 4 אפשרויות — Blackjack Drill</title>
+<meta name="description" content="אפליקציית תרגול ל-iOS ללימוד האסטרטגיה הבסיסית בבלאק ג'ק. רואים יד, בוחרים משיכה, עמידה, הכפלה או פיצול, וקוראים הסבר בשורה אחת אחרי כל תשובה. לתרגול בלבד: בלי הימורים בכסף אמיתי, בלי סכומי הימור ובלי צ'יפים. למבוגרים (18+).">
+<meta property="og:type" content="website">
+<meta property="og:title" content="תרגול אסטרטגיה בסיסית — Blackjack Drill">
+<meta property="og:description" content="לומדים את האסטרטגיה הבסיסית בבלאק ג'ק בשאלות של 4 אפשרויות. לתרגול בלבד: בלי הימורים בכסף אמיתי.">
+<!--chrome:alt-->
+<link rel="canonical" href="https://fukuidinotech.github.io/blackjackdrill-lp/he/">
+<link rel="alternate" hreflang="en" href="https://fukuidinotech.github.io/blackjackdrill-lp/">
+<link rel="alternate" hreflang="ja" href="https://fukuidinotech.github.io/blackjackdrill-lp/ja/">
+<link rel="alternate" hreflang="de" href="https://fukuidinotech.github.io/blackjackdrill-lp/de/">
+<link rel="alternate" hreflang="fr" href="https://fukuidinotech.github.io/blackjackdrill-lp/fr/">
+<link rel="alternate" hreflang="es" href="https://fukuidinotech.github.io/blackjackdrill-lp/es/">
+<link rel="alternate" hreflang="it" href="https://fukuidinotech.github.io/blackjackdrill-lp/it/">
+<link rel="alternate" hreflang="pt-BR" href="https://fukuidinotech.github.io/blackjackdrill-lp/pt-BR/">
+<link rel="alternate" hreflang="nl" href="https://fukuidinotech.github.io/blackjackdrill-lp/nl/">
+<link rel="alternate" hreflang="pl" href="https://fukuidinotech.github.io/blackjackdrill-lp/pl/">
+<link rel="alternate" hreflang="ru" href="https://fukuidinotech.github.io/blackjackdrill-lp/ru/">
+<link rel="alternate" hreflang="ar" href="https://fukuidinotech.github.io/blackjackdrill-lp/ar/">
+<link rel="alternate" hreflang="he" href="https://fukuidinotech.github.io/blackjackdrill-lp/he/">
+<link rel="alternate" hreflang="vi" href="https://fukuidinotech.github.io/blackjackdrill-lp/vi/">
+<link rel="alternate" hreflang="zh-Hans" href="https://fukuidinotech.github.io/blackjackdrill-lp/zh-Hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://fukuidinotech.github.io/blackjackdrill-lp/zh-Hant/">
+<link rel="alternate" hreflang="x-default" href="https://fukuidinotech.github.io/blackjackdrill-lp/">
+<link rel="stylesheet" href="../style.css?v=b884d213">
+<link rel="icon" href="data:,">
+<meta property="og:url" content="https://fukuidinotech.github.io/blackjackdrill-lp/he/">
+<meta property="og:site_name" content="Blackjack Drill">
+<meta property="og:locale" content="he_IL">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta name="twitter:card" content="summary">
+<!--/chrome:alt-->
+</head>
+<body>
+<!--chrome:nav-->
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">21</span>Blackjack Drill</a>
+  <nav class="langs">
+    <details class="langpick">
+      <summary>עברית</summary>
+      <ul>
+        <li><a lang="en" hreflang="en" href="../index.html">English</a></li>
+        <li><a lang="ja" hreflang="ja" href="../ja/index.html">日本語</a></li>
+        <li><a lang="de" hreflang="de" href="../de/index.html">Deutsch</a></li>
+        <li><a lang="fr" hreflang="fr" href="../fr/index.html">Français</a></li>
+        <li><a lang="es" hreflang="es" href="../es/index.html">Español</a></li>
+        <li><a lang="it" hreflang="it" href="../it/index.html">Italiano</a></li>
+        <li><a lang="pt-BR" hreflang="pt-BR" href="../pt-BR/index.html">Português (Brasil)</a></li>
+        <li><a lang="nl" hreflang="nl" href="../nl/index.html">Nederlands</a></li>
+        <li><a lang="pl" hreflang="pl" href="../pl/index.html">Polski</a></li>
+        <li><a lang="ru" hreflang="ru" href="../ru/index.html">Русский</a></li>
+        <li><a lang="ar" hreflang="ar" href="../ar/index.html">العربية</a></li>
+        <li><a lang="he" hreflang="he" href="index.html" aria-current="true">עברית</a></li>
+        <li><a lang="vi" hreflang="vi" href="../vi/index.html">Tiếng Việt</a></li>
+        <li><a lang="zh-Hans" hreflang="zh-Hans" href="../zh-Hans/index.html">简体中文</a></li>
+        <li><a lang="zh-Hant" hreflang="zh-Hant" href="../zh-Hant/index.html">繁體中文</a></li>
+      </ul>
+    </details>
+  </nav>
+  <nav class="pages">
+    <a href="index.html" aria-current="page">דף הבית</a>
+    <a href="support/index.html">תמיכה</a>
+    <a href="privacy/index.html">מדיניות פרטיות</a>
+    <a href="terms/index.html">תנאי שימוש</a>
+  </nav>
+</header>
+<!--/chrome:nav-->
+<main>
+  <section class="hero">
+    <div>
+      <p class="eyebrow">תרגול אסטרטגיה בסיסית · iOS</p>
+      <h1>לומדים את המהלך הנכון, יד אחר יד.</h1>
+      <p class="lead">האפליקציה Blackjack Drill היא חוברת תרגול לאסטרטגיה הבסיסית בבלאק ג'ק. רואים את הקלף הגלוי של הדילר ואת שני הקלפים שלכם, ובוחרים משיכה, עמידה, הכפלה או פיצול. אחרי כל תשובה מקבלים הסבר בשורה אחת, כך שהמהלך יהיה ברור בפעם הבאה שתראו אותו.</p>
+      <p class="soon">בקרוב ב-App Store</p>
+      <p class="soon-sub">ל-iPhone עם iOS 17 ואילך. שם האפליקציה זמני ועשוי להשתנות לפני ההשקה.</p>
+    </div>
+
+    <figure class="demo" aria-label="שאלה לדוגמה: הדילר מציג 6, בידכם 13 קשה, והתשובה היא עמידה.">
+      <p class="demo-label">הקלף הגלוי של הדילר</p>
+      <div class="demo-cards" aria-hidden="true">
+        <div class="card"><span class="rank">6</span><span class="suit">♣</span></div>
+      </div>
+      <p class="demo-label">היד שלך · <b>13 קשה</b></p>
+      <div class="demo-cards" aria-hidden="true">
+        <div class="card"><span class="rank">8</span><span class="suit">♠</span></div>
+        <div class="card"><span class="rank">5</span><span class="suit red">♥</span></div>
+      </div>
+      <p class="demo-feedback"><strong>נכון</strong><span>עמידה על 13 מול 6. סביר שהדילר יישרף.</span></p>
+      <ul class="demo-choices" aria-hidden="true">
+        <li>משיכה</li>
+        <li class="is-right">עמידה</li>
+        <li>הכפלה</li>
+        <li class="unavailable">פיצול</li>
+      </ul>
+      <figcaption>המחשה של שאלה, לא צילום מסך. האפליקציה שתושק עשויה להיראות אחרת.</figcaption>
+    </figure>
+  </section>
+
+  <div class="notice">
+    <p><strong>לתרגול בלבד.</strong> ב-Blackjack Drill אין הימורים בכסף אמיתי, אין סכומי הימור ואין צ'יפים, ואי אפשר לזכות או להפסיד בה דבר. היא אינה מבטיחה שום תוצאה בשולחן אמיתי. למבוגרים (18+).</p>
+  </div>
+
+  <h2>איך זה עובד</h2>
+  <ol class="steps">
+    <li><strong>פותחים את האפליקציה ומתחילים</strong><span>הקשה אחת מתחילה סבב של 10 שאלות. בלי התחברות ובלי שאלות הגדרה.</span></li>
+    <li><strong>בוחרים אחד מארבעה מהלכים</strong><span>משיכה, עמידה, הכפלה או פיצול, ליד שמולכם.</span></li>
+    <li><strong>קוראים את ההסבר</strong><span>בין אם צדקתם ובין אם טעיתם, רואים את המהלך לפי האסטרטגיה הבסיסית ושורה אחת שמסבירה למה.</span></li>
+    <li><strong>מתרגלים שוב את מה שפספסתם</strong><span>אחרי סבב, מתרגלים רק את הידיים שטעיתם בהן.</span></li>
+  </ol>
+
+  <h2>מה אפשר לעשות</h2>
+  <ul class="features">
+    <li>לתרגל אסטרטגיה בסיסית בשאלות של 4 אפשרויות: ידיים קשות, ידיים רכות וזוגות</li>
+    <li>הסבר בשורה אחת אחרי כל תשובה</li>
+    <li>תוצאה אחרי כל סבב: דיוק, זמן תשובה ממוצע, הרצף הארוך ביותר, והידיים שטעיתם בהן הכי הרבה</li>
+    <li>תרגול חוזר שמורכב רק מהידיים שטעיתם בהן, כדי שתטעו בהן פחות בפעם הבאה</li>
+    <li>בלי חשבון. נתוני התרגול נשמרים במכשיר שלכם</li>
+    <li>בלי פרסומות בזמן שעונים על שאלות</li>
+  </ul>
+  <p class="note">השאלות מניחות חוקי שולחן נפוצים: 4 עד 8 חפיסות, הדילר עומד על 17 רך, הכפלה אחרי פיצול מותרת, ואין כניעה. שולחנות שונים זה מזה, ולכן כדאי לבדוק את החוקים במקום שבו אתם משחקים.</p>
+
+  <h2>בחינם ו-Pro</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th></th><th>בחינם (עם פרסומות)</th><th>מינוי Pro</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">תרגול האסטרטגיה הבסיסית</th><td>ללא הגבלה</td><td>ללא הגבלה</td></tr>
+        <tr><th scope="row">תרגול חוזר של הידיים שטעיתם בהן</th><td>פעם ביום</td><td>ללא הגבלה</td></tr>
+        <tr><th scope="row">חוקי השולחן</th><td>חוקים סטנדרטיים</td><td>שינוי של שני חוקים: הדילר מושך או עומד על 17 רך, והכפלה אחרי פיצול</td></tr>
+        <tr><th scope="row">פרסומות</th><td>מוצגות</td><td>אין</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">השימוש באפליקציה חינם, עם פרסומות (Google AdMob). הפרסומות מופיעות במסך הבית, במסך התוצאה ובין הסבבים, ולעולם לא במהלך התרגול.</p>
+  <p class="note">מינוי Pro הוא מינוי המתחדש אוטומטית, חודשי או שנתי. המחיר מוצג באפליקציה וב-App Store לפני הרכישה. המינוי מתחדש אוטומטית, אלא אם מבטלים אותו לפחות 24 שעות לפני תום התקופה הנוכחית, ואפשר לבטל בכל עת בהגדרות החשבון ב-App Store. ראו את <a href="terms/index.html">תנאי השימוש</a> ואת <a href="privacy/index.html">מדיניות הפרטיות</a>.</p>
+
+  <h2>חשוב לקרוא</h2>
+  <p class="note">האפליקציה Blackjack Drill היא עזר לימוד למבוגרים (18+). היא אינה מציעה הימורים בכסף אמיתי, ואין בה כסף או פרסים מכל סוג. היא מיועדת לתרגול הרחק מהשולחן, ואינה מיועדת לשימוש בזמן משחק בשולחן אמיתי. אסטרטגיה בסיסית עוזרת לטעות פחות; היא אינה מבטלת את יתרון הבית, ושום דבר באפליקציה אינו מבטיח תוצאה כלשהי במשחק אמיתי. חוקי ההימורים ומגבלות הגיל משתנים ממקום למקום; יש לפעול לפי הכללים החלים במקום שבו אתם נמצאים. אם ההימורים מפסיקים להיות הנאה, אנא פנו לקבלת תמיכה משירות סיוע מקומי.</p>
+</main>
+<!--chrome:foot-->
+<footer>
+  <p class="foot-links">
+    <a href="support/index.html">תמיכה</a>
+    <a href="privacy/index.html">מדיניות פרטיות</a>
+    <a href="terms/index.html">תנאי שימוש</a>
+    <a href="mailto:fukuidinotech@gmail.com">יצירת קשר</a>
+  </p>
+  <p>Blackjack Drill — תרגול אסטרטגיה בסיסית ל-iOS</p>
+  <p>&copy; 2026 Toru Fukui</p>
+</footer>
+<!--/chrome:foot-->
+</body>
+</html>

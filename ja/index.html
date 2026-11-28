@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blackjack Drill — ベーシックストラテジーを4択の問題で練習</title>
+<meta name="description" content="ブラックジャックのベーシックストラテジーを覚えるための iOS 練習アプリ。手札を見て、ヒット、スタンド、ダブル、スプリットから選び、答えるたびに1行の理由を読めます。練習専用: 実際のお金を賭けるギャンブル、ベット、チップはありません。成人（18歳以上）向け。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Blackjack Drill — ベーシックストラテジーを練習">
+<meta property="og:description" content="ブラックジャックのベーシックストラテジーを4択の問題で覚える。練習専用: 実際のお金を賭けるギャンブルはありません。">
+<!--chrome:alt-->
+<link rel="canonical" href="https://fukuidinotech.github.io/blackjackdrill-lp/ja/">
+<link rel="alternate" hreflang="en" href="https://fukuidinotech.github.io/blackjackdrill-lp/">
+<link rel="alternate" hreflang="ja" href="https://fukuidinotech.github.io/blackjackdrill-lp/ja/">
+<link rel="alternate" hreflang="de" href="https://fukuidinotech.github.io/blackjackdrill-lp/de/">
+<link rel="alternate" hreflang="fr" href="https://fukuidinotech.github.io/blackjackdrill-lp/fr/">
+<link rel="alternate" hreflang="es" href="https://fukuidinotech.github.io/blackjackdrill-lp/es/">
+<link rel="alternate" hreflang="it" href="https://fukuidinotech.github.io/blackjackdrill-lp/it/">
+<link rel="alternate" hreflang="pt-BR" href="https://fukuidinotech.github.io/blackjackdrill-lp/pt-BR/">
+<link rel="alternate" hreflang="nl" href="https://fukuidinotech.github.io/blackjackdrill-lp/nl/">
+<link rel="alternate" hreflang="pl" href="https://fukuidinotech.github.io/blackjackdrill-lp/pl/">
+<link rel="alternate" hreflang="ru" href="https://fukuidinotech.github.io/blackjackdrill-lp/ru/">
+<link rel="alternate" hreflang="ar" href="https://fukuidinotech.github.io/blackjackdrill-lp/ar/">
+<link rel="alternate" hreflang="he" href="https://fukuidinotech.github.io/blackjackdrill-lp/he/">
+<link rel="alternate" hreflang="vi" href="https://fukuidinotech.github.io/blackjackdrill-lp/vi/">
+<link rel="alternate" hreflang="zh-Hans" href="https://fukuidinotech.github.io/blackjackdrill-lp/zh-Hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://fukuidinotech.github.io/blackjackdrill-lp/zh-Hant/">
+<link rel="alternate" hreflang="x-default" href="https://fukuidinotech.github.io/blackjackdrill-lp/">
+<link rel="stylesheet" href="../style.css?v=b884d213">
+<link rel="icon" href="data:,">
+<meta property="og:url" content="https://fukuidinotech.github.io/blackjackdrill-lp/ja/">
+<meta property="og:site_name" content="Blackjack Drill">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="he_IL">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta name="twitter:card" content="summary">
+<!--/chrome:alt-->
+</head>
+<body>
+<!--chrome:nav-->
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">21</span>Blackjack Drill</a>
+  <nav class="langs">
+    <details class="langpick">
+      <summary>日本語</summary>
+      <ul>
+        <li><a lang="en" hreflang="en" href="../index.html">English</a></li>
+        <li><a lang="ja" hreflang="ja" href="index.html" aria-current="true">日本語</a></li>
+        <li><a lang="de" hreflang="de" href="../de/index.html">Deutsch</a></li>
+        <li><a lang="fr" hreflang="fr" href="../fr/index.html">Français</a></li>
+        <li><a lang="es" hreflang="es" href="../es/index.html">Español</a></li>
+        <li><a lang="it" hreflang="it" href="../it/index.html">Italiano</a></li>
+        <li><a lang="pt-BR" hreflang="pt-BR" href="../pt-BR/index.html">Português (Brasil)</a></li>
+        <li><a lang="nl" hreflang="nl" href="../nl/index.html">Nederlands</a></li>
+        <li><a lang="pl" hreflang="pl" href="../pl/index.html">Polski</a></li>
+        <li><a lang="ru" hreflang="ru" href="../ru/index.html">Русский</a></li>
+        <li><a lang="ar" hreflang="ar" href="../ar/index.html">العربية</a></li>
+        <li><a lang="he" hreflang="he" href="../he/index.html">עברית</a></li>
+        <li><a lang="vi" hreflang="vi" href="../vi/index.html">Tiếng Việt</a></li>
+        <li><a lang="zh-Hans" hreflang="zh-Hans" href="../zh-Hans/index.html">简体中文</a></li>
+        <li><a lang="zh-Hant" hreflang="zh-Hant" href="../zh-Hant/index.html">繁體中文</a></li>
+      </ul>
+    </details>
+  </nav>
+  <nav class="pages">
+    <a href="index.html" aria-current="page">トップ</a>
+    <a href="support/index.html">サポート</a>
+    <a href="privacy/index.html">プライバシーポリシー</a>
+    <a href="terms/index.html">利用規約</a>
+  </nav>
+</header>
+<!--/chrome:nav-->
+<main>
+  <section class="hero">
+    <div>
+      <p class="eyebrow">ベーシックストラテジーの練習 · iOS</p>
+      <h1>正しい一手を、1問ずつ覚える。</h1>
+      <p class="lead">Blackjack Drill は、ブラックジャックのベーシックストラテジーの練習帳です。ディーラーのアップカード（表向きの1枚）と自分の2枚の手札を見て、ヒット、スタンド、ダブル、スプリットから選びます。答えるたびに理由が1行出るので、次に同じ手を見たときに、なぜその一手なのかがわかります。</p>
+      <p class="soon">App Store で近日公開</p>
+      <p class="soon-sub">iPhone 用。iOS 17 以降。アプリ名は仮のもので、公開までに変わることがあります。</p>
+    </div>
+
+    <figure class="demo" aria-label="問題の例: ディーラーのアップカードは6、あなたの手はハード13で、正解はスタンド。">
+      <p class="demo-label">ディーラーのアップカード</p>
+      <div class="demo-cards" aria-hidden="true">
+        <div class="card"><span class="rank">6</span><span class="suit">♣</span></div>
+      </div>
+      <p class="demo-label">あなたの手 · <b>ハード13</b></p>
+      <div class="demo-cards" aria-hidden="true">
+        <div class="card"><span class="rank">8</span><span class="suit">♠</span></div>
+        <div class="card"><span class="rank">5</span><span class="suit red">♥</span></div>
+      </div>
+      <p class="demo-feedback"><strong>正解</strong><span>13 対 6 はスタンド。ディーラーがバーストしやすい場面です。</span></p>
+      <ul class="demo-choices" aria-hidden="true">
+        <li>ヒット</li>
+        <li class="is-right">スタンド</li>
+        <li>ダブル</li>
+        <li class="unavailable">スプリット</li>
+      </ul>
+      <figcaption>問題のイメージ図です。スクリーンショットではありません。公開されるアプリは見た目が異なることがあります。</figcaption>
+    </figure>
+  </section>
+
+  <div class="notice">
+    <p><strong>練習専用です。</strong> Blackjack Drill に、実際のお金を賭けるギャンブル、ベット、チップはありません。アプリの中で何かを得たり失ったりすることもありません。実際のテーブルでのいかなる結果も保証しません。成人（18歳以上）向け。</p>
+  </div>
+
+  <h2>使い方</h2>
+  <ol class="steps">
+    <li><strong>アプリを開いて始める</strong><span>1タップで、10問のセットが始まります。サインインも、設定の質問もありません。</span></li>
+    <li><strong>4つの手から1つを選ぶ</strong><span>目の前の手に対して、ヒット、スタンド、ダブル、スプリットのどれかを選びます。</span></li>
+    <li><strong>理由を読む</strong><span>正解でも不正解でも、ベーシックストラテジーの一手と、その理由が1行で表示されます。</span></li>
+    <li><strong>間違えた手をやり直す</strong><span>セットが終わったら、間違えた手だけを練習できます。</span></li>
+  </ol>
+
+  <h2>できること</h2>
+  <ul class="features">
+    <li>ベーシックストラテジーを4択の問題で練習: ハードの手、ソフトの手、ペア</li>
+    <li>答えるたびに、理由を1行で表示</li>
+    <li>セットごとの結果: 正答率、平均回答時間、最長の連続正解、いちばん多く間違えた手</li>
+    <li>間違えた手だけで作るやり直しの練習。次に同じ手でミスを減らせるように</li>
+    <li>アカウントなし。練習の記録は端末の中に保存されます</li>
+    <li>問題に答えているあいだは広告なし</li>
+  </ul>
+  <p class="note">問題は、よくあるテーブルのルールを前提にしています: 4〜8デッキ、ディーラーはソフト17でスタンド、スプリット後のダブル可、サレンダーなし。テーブルによってルールは異なるので、プレイする場所のルールを確認してください。</p>
+
+  <h2>無料と Pro</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th></th><th>無料（広告あり）</th><th>Pro（サブスクリプション）</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">ベーシックストラテジーの練習</th><td>無制限</td><td>無制限</td></tr>
+        <tr><th scope="row">間違えた手のやり直し</th><td>1日1回</td><td>無制限</td></tr>
+        <tr><th scope="row">テーブルのルール</th><td>標準のルール</td><td>2つのルールを変更: ディーラーがソフト17でヒットするかスタンドするか、スプリット後のダブル</td></tr>
+        <tr><th scope="row">広告</th><td>表示あり</td><td>なし</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">アプリは広告（Google AdMob）つきで、無料で使えます。広告はホーム画面と結果画面、セットの合間に表示され、練習の途中には表示されません。</p>
+  <p class="note">Pro は自動更新のサブスクリプション（月額または年額）です。価格は購入前に、アプリ内と App Store に表示されます。現在の期間が終わる24時間前までに解約しないかぎり自動的に更新され、解約は App Store のアカウント設定からいつでもできます。<a href="terms/index.html">利用規約</a>と<a href="privacy/index.html">プライバシーポリシー</a>をご覧ください。</p>
+
+  <h2>お読みください</h2>
+  <p class="note">Blackjack Drill は、成人（18歳以上）向けの学習用アプリです。実際のお金を賭けるギャンブルは提供せず、現金や賞品のたぐいも一切ありません。テーブルを離れた場所で練習するためのもので、実際のテーブルでプレイしながら使うことは想定していません。ベーシックストラテジーはミスを減らす助けになりますが、ハウスエッジ（カジノ側の優位）をなくすものではなく、アプリ内のどの内容も、実際のゲームでの結果を約束するものではありません。ギャンブルに関する法律と年齢制限は地域によって異なります。お住まいの地域や滞在先の決まりに従ってください。ギャンブルを楽しめなくなったときは、お近くの相談窓口に相談してください。</p>
+</main>
+<!--chrome:foot-->
+<footer>
+  <p class="foot-links">
+    <a href="support/index.html">サポート</a>
+    <a href="privacy/index.html">プライバシーポリシー</a>
+    <a href="terms/index.html">利用規約</a>
+    <a href="mailto:fukuidinotech@gmail.com">お問い合わせ</a>
+  </p>
+  <p>Blackjack Drill — iOS 向けのベーシックストラテジー練習</p>
+  <p>&copy; 2026 Toru Fukui</p>
+</footer>
+<!--/chrome:foot-->
+</body>
+</html>
