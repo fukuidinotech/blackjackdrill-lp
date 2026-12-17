@@ -8,7 +8,7 @@
 
 <p align="center"><sub>Practice only: no real-money gambling, no bets, no chips. For adults (18+).</sub></p>
 
-<p align="center">Coming soon to the App Store.</p>
+<p align="center"><a href="https://apps.apple.com/app/id6841494529">View on the App Store</a></p>
 
 <p align="center">
   <a href="https://fukuidinotech.github.io/blackjackdrill-lp/">https://fukuidinotech.github.io/blackjackdrill-lp/</a>

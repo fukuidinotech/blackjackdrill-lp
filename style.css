@@ -46,6 +46,8 @@ main > header { border-bottom: 1px solid var(--line); padding: 32px 0 18px; marg
 .hero h1 { font-size: clamp(36px, 7vw, 54px); font-weight: 800; line-height: 1.04; letter-spacing: -.045em; margin-bottom: 18px; }
 .lead { margin: 0 0 22px; color: var(--txt); }
 .soon { display: inline-block; margin: 0; padding: 10px 16px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surf); color: var(--txt); font-size: 15px; font-weight: 700; }
+a.soon { border-color: var(--pri); color: var(--pri); text-decoration: none; }
+a.soon:hover { background: var(--pri-soft); }
 .soon-sub { margin: 10px 0 0; color: var(--mut); font-size: 14px; }
 @media (max-width: 700px) { .hero { grid-template-columns: 1fr; gap: 28px; padding-top: 32px; } }
 
