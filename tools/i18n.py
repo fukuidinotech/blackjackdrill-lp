@@ -231,6 +231,17 @@ def violations(text: str) -> list[str]:
     return out
 
 
+def sitemap() -> str:
+    """Search Console に渡す一覧。URL は各ページの canonical と同じにする"""
+    out = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for lang in LANGS:
+        for page in PAGES:
+            out.append(f"  <url><loc>{url_for(lang, page)}</loc></url>")
+    out.append("</urlset>")
+    return "\n".join(out) + "\n"
+
+
 def main() -> int:
     check = "--check" in sys.argv
     stale, missing, bad = [], [], []
@@ -250,6 +261,12 @@ def main() -> int:
                     path.write_text(after, encoding="utf-8")
             bad += [f"{name}: {v}" for v in violations(after)]
     bad += [f"{CSS}: {v}" for v in violations((ROOT / CSS).read_text(encoding="utf-8"))]
+
+    sm, want = ROOT / "sitemap.xml", sitemap()
+    if not sm.exists() or sm.read_text(encoding="utf-8") != want:
+        stale.append(sm.name)
+        if not check:
+            sm.write_text(want, encoding="utf-8")
 
     for name in missing:
         print(f"無い: {name}")
