@@ -138,14 +138,18 @@ def block_alt(lang: str, page: str) -> str:
     lines.append(f'<link rel="icon" href="{asset(lang, page, "favicon.ico")}" sizes="16x16 32x32 48x48">')
     lines.append(f'<link rel="icon" type="image/png" href="{asset(lang, page, "favicon.png")}" sizes="192x192">')
     lines.append(f'<link rel="apple-touch-icon" href="{asset(lang, page, "apple-touch-icon.png")}">')
-    # SNS で共有されたときの情報。og:title / description は各ページで手書きする（og:image はまだ無い）
+    # SNS で共有されたときの情報。og:title / description は各ページで手書きする
+    # og:image は ja と、それ以外（英語）の2枚。元と撮り直し方は ~/work/apps/tools/ogp/（この repo の外）
     lines.append(f'<meta property="og:url" content="{url_for(lang, page)}">')
     lines.append(f'<meta property="og:site_name" content="{LANGS[lang]["app"]}">')
     lines.append(f'<meta property="og:locale" content="{LANGS[lang]["locale"]}">')
     for other in LANGS:
         if other != lang:
             lines.append(f'<meta property="og:locale:alternate" content="{LANGS[other]["locale"]}">')
-    lines.append('<meta name="twitter:card" content="summary">')
+    lines.append(f'<meta property="og:image" content="{BASE}og-{"ja" if lang == "ja" else "en"}.png">')
+    lines.append('<meta property="og:image:width" content="1200">')
+    lines.append('<meta property="og:image:height" content="630">')
+    lines.append('<meta name="twitter:card" content="summary_large_image">')
     return "\n".join(lines)
 
 
