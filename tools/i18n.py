@@ -134,9 +134,11 @@ def block_alt(lang: str, page: str) -> str:
             lines.append(f'<link rel="alternate" hreflang="{other}" href="{url_for(other, page)}">')
         lines.append(f'<link rel="alternate" hreflang="x-default" href="{url_for("en", page)}">')
     lines.append(f'<link rel="stylesheet" href="{asset(lang, page, CSS)}?v={css_version(CSS)}">')
-    # アイコンの画像はまだ無い。ブラウザが /favicon.ico を取りに行かないよう、空のアイコンを指す
-    lines.append('<link rel="icon" href="data:,">')
-    # SNS で共有されたときの情報。og:title / description は各ページで手書きする（og:image はアイコンができてから）
+    # アプリのアイコンから作ったもの
+    lines.append(f'<link rel="icon" href="{asset(lang, page, "favicon.ico")}" sizes="16x16 32x32 48x48">')
+    lines.append(f'<link rel="icon" type="image/png" href="{asset(lang, page, "favicon.png")}" sizes="192x192">')
+    lines.append(f'<link rel="apple-touch-icon" href="{asset(lang, page, "apple-touch-icon.png")}">')
+    # SNS で共有されたときの情報。og:title / description は各ページで手書きする（og:image はまだ無い）
     lines.append(f'<meta property="og:url" content="{url_for(lang, page)}">')
     lines.append(f'<meta property="og:site_name" content="{LANGS[lang]["app"]}">')
     lines.append(f'<meta property="og:locale" content="{LANGS[lang]["locale"]}">')
